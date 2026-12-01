@@ -52,3 +52,15 @@ username = ""
 
 # String containing spaces
 full_name = "Mark Brown"
+
+# combine strings (concatenation)
+
+# we can combine strngs using the 
+# plus + operator
+
+user_review = " Johah"
+last_name = "Abrams"
+
+full_name = user_review + " " + last_name
+
+print(full_name)
