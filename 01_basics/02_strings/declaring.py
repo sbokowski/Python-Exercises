@@ -64,3 +64,13 @@ last_name = "Abrams"
 full_name = user_review + " " + last_name
 
 print(full_name)
+
+# other example using single quotes inside strings 
+
+abc_msg = " he says 'Hey Bob! '"
+print(abc_msg)
+
+cde_msg = " Get down here 'We have problem' !"
+print(cde_msg)
+
+
